@@ -1,9 +1,9 @@
 # 30-Day Python + Math Sprint
 
 ## Неделя 1 (Дни 1–6)
-- [ ] CS50P Week 0: лекции + Problem Set 0 (`check50` green) *(лекция просмотрена, 0 задач сделано)*
+- [x] CS50P Week 0: лекции + Problem Set 0 (`check50` green) *(лекция просмотрена, все задачи сделаны)*
 - [ ] CS50P Week 1: лекции + Problem Set 1 (`check50` green)
-- [ ] Khan Academy: Algebra 1 → Linear equations & graphs
+- [ ] Khan Academy: Algebra 1 → Linear equations & graphs *(пройдено 44%)*
 - [ ] Khan Academy: Geometry → Distance formula
 
 ## Неделя 2 (Дни 7–13)
@@ -23,4 +23,4 @@
 
 ## Дневник (коротко: дата | часы | что сделал)
 - День 1: (лекция + алгебра): 06.12 | 2 часа | CS50P Week 0 (посмотрел всю лекцию), Khan Academy (Algebra 1, UNIT 4: прошел первый урок, начал 2.)
-- День 2:
+- День 2: (задачи + алгебра): 07.12 | 2 часа | CS50P Week 0 (выполнил все задачи), Khan Academy (Algebra 1, UNIT 4: прошел slope и Horizontal & Vertical lines)
